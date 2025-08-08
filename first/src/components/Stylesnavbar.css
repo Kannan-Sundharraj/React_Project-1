@@ -1,0 +1,19 @@
+.home-navbar p:hover{
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.home-navbar{
+    background-color: rgb(126, 192, 218);
+}
+
+.underline{
+    margin: 0;
+}
+
+.footer-icons i:hover{
+    border: 1px solid black;
+    border-radius: 50%;
+}
